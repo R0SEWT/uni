@@ -29,3 +29,8 @@ https://concurrente.rosewt.dev/*  https://uni.rosewt.dev/concurrente/:splat  301
 # --- Gerencia de Proyectos en Computación (1ASI0727), cuarto avance del Grupo 05
 # Origen: gpp-av4-rosewt, publicado por GPP-course/course/av4/publicar.sh
 /gpp/av4/*            https://gpp-av4-rosewt.netlify.app/:splat       200
+
+# --- Complex Networks (1ACC0202), Hito 2 del proyecto final del Grupo 2 (corredores críticos)
+# Origen: corredores-criticos-hito2 (sin pretty URLs: enlaza notebook.html), armado desde
+# InWatch/experiments/corredores-criticos (rama develop)
+/complex-networks/hito2/*  https://corredores-criticos-hito2.netlify.app/:splat  200

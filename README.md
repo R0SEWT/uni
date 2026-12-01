@@ -17,6 +17,7 @@ publicar la PC4 no toca este repo, y este repo no carga 15 MB por deck.
 | `/gpp/av2/` | Gerencia de Proyectos en Computación (1ASI0727), segundo avance | `sops-rosewt` | `GPP-course` |
 | `/gpp/av3/` | Gerencia de Proyectos en Computación (1ASI0727), tercer avance | `gpp-av3-rosewt` | `GPP-course/course/av3/publicar.sh` |
 | `/gpp/av4/` | Gerencia de Proyectos en Computación (1ASI0727), cuarto avance | `gpp-av4-rosewt` | `GPP-course/course/av4/publicar.sh` |
+| `/complex-networks/hito2/` | Complex Networks (1ACC0202), Hito 2 del proyecto final | `corredores-criticos-hito2` | a mano, desde `InWatch/experiments/corredores-criticos` (rama `develop`) |
 
 Fuera de los cursos, la portada enlaza (sin proxy) el taller de la rama IEEE UPC en
 <https://jev.rosewt.dev>: su aplicación usa rutas absolutas y no se puede montar en una subcarpeta.
@@ -45,7 +46,9 @@ bash publicar.sh
 ## Sumar una entrega
 
 1. Publicarla desde su repo en un sitio de Netlify propio. Sus enlaces internos tienen que ser
-   relativos (`pc3/`, no `/pc3/`): la página se sirve dentro de una subcarpeta.
+   relativos (`pc3/`, no `/pc3/`): la página se sirve dentro de una subcarpeta. Si enlaza archivos
+   `.html` (como `notebook.html`), apagar *Pretty URLs* en ese sitio de origen y volver a publicarlo:
+   Netlify reescribe `notebook.html` como `/notebook`, que es absoluto y se sale de la subcarpeta.
 2. Si el curso es nuevo, agregar su regla en `sitio/_redirects`. Si el curso ya está montado entero
    (como `/concurrente/*`), no hace falta: la entrega aparece sola en `/concurrente/<entrega>/`.
 3. Agregar su tarjeta en `sitio/index.html` y correr `bash publicar.sh`.
